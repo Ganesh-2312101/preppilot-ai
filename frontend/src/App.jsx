@@ -68,7 +68,6 @@ export default function App() {
                 </div>
                 <div>
                   <div className="text-base font-bold text-slate-900 leading-tight">PrepPilot AI</div>
-                  <div className="text-[11px] text-indigo-600 font-medium">Track 2: Sidekick</div>
                 </div>
               </div>
               <button
